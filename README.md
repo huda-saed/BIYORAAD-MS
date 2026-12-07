@@ -1,77 +1,295 @@
-# BiyoRaad — Smart Water Management System
-Hargeisa iyo degmooyinkeeda (Somaliland) · Python, Django, Django REST Framework, SQLite, Bootstrap 5, Leaflet, Chart.js
-**Version dhammaystiran — 7 December 2026**
+💧 BiyoRaad – Smart Water Finder
 
-Mashruucan waa **hal project** oo shaqeeya. Laga bilaabo galkan (`manage.py`) waxaad ka furi kartaa system-ka oo dhan.
+A Web-Based Smart Water Management System for Somaliland
 
-## Sida loo shido (Windows / Mac / Linux)
-Python 3.12 ama ka sii weyn ayaa loo baahan yahay.
+BiyoRaad is a web-based smart water management platform designed to improve access to water information and support better water resource management in Hargeisa and its surrounding districts, Somaliland.
 
-```
+The system connects community members, water officers, and administrators through one platform where users can locate water sources, check water availability, report water-related problems, and manage water services.
+
+Our goal is to use technology to make water information more accessible, encourage community participation, and support effective water management.
+
+⸻
+
+🌍 Project Overview
+
+Access to reliable water information is an important challenge for many communities. People need a convenient way to identify nearby water sources and know whether water is available.
+
+BiyoRaad aims to address this challenge by providing a centralized platform for water source information, community reporting, location management, and water billing operations.
+
+Initial Project Coverage: Hargeisa and its surrounding districts, Maroodi Jeex, Somaliland.
+
+🎯 Project Objectives
+
+* Make water source information easier to access.
+* Help communities locate registered water sources.
+* Provide information about water availability.
+* Allow residents to report water shortages and water-related problems.
+* Help water officers monitor and manage water sources.
+* Support water usage tracking and billing management.
+* Improve communication between communities and water management authorities.
+
+✨ Key Features
+
+1. Water Source Finder
+
+* View registered water sources.
+* Explore water source locations.
+* Check water availability status.
+* View individual water source details.
+
+2. Water Availability Monitoring
+
+Water sources can have the following statuses:
+
+* Available
+* Low
+* Dry
+* Unknown
+
+3. Community Reporting
+
+* Submit water-related reports.
+* Report water shortages and problems.
+* Track submitted reports.
+* Allow authorized officers to review and update reports.
+
+4. Interactive Map
+
+* Explore water source locations.
+* View registered locations.
+* Support location-based water information.
+
+5. User Management
+
+* User registration and login.
+* User profile management.
+* Password change functionality.
+* Role-based access control.
+
+6. Dashboard
+
+* Community member dashboard.
+* Water officer dashboard.
+* Administrator dashboard.
+* Water management information and statistics.
+
+7. Water Billing Management
+
+* Manage water meters.
+* Record water meter readings.
+* Generate bills based on recorded usage.
+* View billing information.
+* Record payments.
+* Track overdue bills.
+
+8. Location Management
+
+* Manage regions and districts.
+* Manage towns and locations.
+* Organize registered water sources by location.
+
+👥 User Roles
+
+Role	Responsibilities
+Administrator	Manages users, locations, water sources, and system operations.
+Water Officer	Manages water sources, reviews reports, and records meter readings.
+Community Member	Finds water sources, submits reports, views usage, and manages bills.
+
+🛠️ Technologies Used
+
+Technology	Purpose
+Python	Main programming language
+Django 6.1.3	Backend web framework
+Django REST Framework	REST API development
+HTML5	Web page structure
+CSS3	Interface styling
+JavaScript	Frontend functionality
+Bootstrap 5	Responsive interface
+SQLite	Development database
+Leaflet	Interactive maps
+OpenStreetMap	Map data
+Chart.js	Data visualization
+
+📂 Project Structure
+
+BiyoRaad-Final/
+│
+├── config/
+│   ├── settings.py
+│   ├── urls.py
+│   ├── asgi.py
+│   └── wsgi.py
+│
+├── biyoraad/
+│   ├── accounts/
+│   ├── billing/
+│   ├── dashboard/
+│   ├── locations/
+│   ├── reports/
+│   ├── water_sources/
+│   ├── assets/
+│   └── templates and pages
+│
+├── design/
+│   ├── HTML prototypes
+│   ├── css/
+│   └── assets/
+│
+├── docs/
+│   ├── database/
+│   └── project-management/
+│
+├── manage.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+
+⚙️ Installation and Setup
+
+Follow these steps to run BiyoRaad on your local computer.
+
+Prerequisites
+
+* Python 3.12 or later.
+* Visual Studio Code (recommended).
+* Git.
+* Internet connection for external map and frontend resources.
+
+Step 1: Clone the Repository
+
+git clone https://github.com/huda-saed/BiyoRaad-Smart-Water-Finder.git
+
+Step 2: Open the Project Folder
+
+cd BiyoRaad-Smart-Water-Finder
+
+Step 3: Create a Virtual Environment
+
 python -m venv venv
-venv\Scripts\activate            (Mac/Linux: source venv/bin/activate)
+
+Step 4: Activate the Virtual Environment
+
+For Windows:
+
+venv\Scripts\activate
+
+For macOS/Linux:
+
+source venv/bin/activate
+
+Step 5: Install Dependencies
+
 pip install -r requirements.txt
+
+Step 6: Apply Database Migrations
+
 python manage.py migrate
-python manage.py seed_demo       (ikhtiyaari: xog tijaabo ah)
+
+Step 7: Load Optional Demo Data
+
+python manage.py seed_demo
+
+This command creates sample data for demonstration and testing.
+
+Step 8: Run the Development Server
+
 python manage.py runserver
-```
-Kadib fur http://127.0.0.1:8000 (internet ayaa loo baahan yahay: Bootstrap, Leaflet iyo khariidadda CDN ayey ka yimaadaan).
 
-**Accounts-ka tijaabada** (kaliya haddii aad shaqaysiisay `seed_demo`, password: `Demo12345!`):
+Step 9: Open BiyoRaad
 
-| Username | Door | Waxa uu arkaa |
-|---|---|---|
-| `admin` | Maamule | Dhammaan, `admin.html`, goobaha, `/admin/` |
-| `officer` | Sarkaalka biyaha | Maamul ilaha, warbixinnada, akhriska mitirrada |
-| `member` | Xubin bulsho | Warbixinnadiisa, mitirradiisa iyo biilashiisa |
+Visit:
 
-Hadaadan isticmaalin `seed_demo`, database-ku wuu madhan yahay: isdiiwaangeli (Register) ama samee admin: `python manage.py createsuperuser`.
+http://127.0.0.1:8000/
 
-## Tests
-```
+To create a new administrator account, use:
+
+python manage.py createsuperuser
+
+🧪 Testing
+
+To run the project’s automated tests:
+
 python manage.py test
-```
-63 tests (27 backend + 36 database/billing) — dhammaan way gudbeen 7 December 2026.
 
-## Waxa ku jira
-| Meel | Qofka | Waxa ay tahay |
-|---|---|---|
-| `biyoraad/*.html`, `biyoraad/assets/` | Huda Saed Osman | Frontend: 17 page, EN/SO, khariidad, dashboards |
-| `design/` | Amina Sa'ad Daaud | UI/UX prototype + design system (fur `design/index.html`) |
-| `docs/project-management/` | Asma Mohmed Artan | Plan, requirements, progress, team roles, integration status |
-| `biyoraad/accounts`, `locations`, `water_sources`, `reports`, `dashboard`, `config/` | Safa Abdi Lahi Sheikh Hassan | Backend: login, doorar, goobo, ilo biyo, warbixinno, dashboard API |
-| `biyoraad/billing/`, `docs/database/` | Xamda Abdi Ali | Database: mitirro, akhris, biilal, lacag-bixin + tests + ERD |
+The project documentation reports 63 automated tests covering backend functionality, database operations, and billing.
 
-## Scope-ka mashruuca
-Mashruucu wuxuu ku koobnaan doonaa **Hargeisa iyo degmooyinkeeda oo keliya**. Gobolka: Maroodi Jeex; degmooyinka: 26 June, Ahmed Dhagax, Gacan Libaax, Ibraahin Koodbuur, 31 May, Macalin Haaruun, Mohamed Mooge, Mohamoud Haybe. Goobo kale (Berbera, Burao, Borama, iwm.) kuma jiraan. Magaalooyinka/xaafadaha waxaa ku daraya maamuluhu.
+🔗 API Endpoints
 
-## Pages (17)
-Dadweyne: index, about, contact, map, sources, source-details, login, register.
-Xubin: dashboard, report, my-reports, billing, profile.
-Sarkaal: manage-sources, manage-reports. Maamule: admin, manage-locations.
+Endpoint	Description
+/api/regions/	Region management
+/api/districts/	District management
+/api/towns/	Town management
+/api/locations/	Location management
+/api/water-sources/	Water source management
+/api/reports/	Community reports
+/api/meters/	Water meter management
+/api/usages/	Water usage records
+/api/bills/	Billing information
+/api/payments/	Payment management
+/api/dashboard/	Dashboard statistics
 
-## API
-| Endpoint | Waxa uu qabto |
-|---|---|
-| `/api/regions/`, `/districts/`, `/towns/`, `/locations/` | Goobaha (qoraal: maamule) |
-| `/api/water-sources/` | Ilaha biyaha (qoraal: sarkaal/maamule, tirtir: maamule) |
-| `/api/reports/` | Warbixinno: xubin wuxuu arkaa kuwiisa; sarkaal wuxuu beddelaa status-ka |
-| `/api/meters/` | Mitirro (sarkaal/maamule ayaa abuura; xubin wuxuu arkaa kuwiisa) |
-| `/api/usages/` | Akhriska mitirka — sarkaal ayaa keydiya, **biil si toos ah ayaa loo sameeyaa** |
-| `/api/bills/` | Biilasha (akhris keliya) |
-| `/api/payments/` | Lacag-bixin: xubin wuxuu bixiyaa biilkiisa; lacag ka badan haraaga lama aqbalo |
-| `/api/dashboard/` | Tirooyin (waxaa ku jira `billing`) |
+📍 Project Location and Scope
 
-## Settings muhiim ah
-| Variable | Default | Macnaha |
-|---|---|---|
-| `BIYORAAD_PRICE_PER_UNIT` | 1.50 | Qiimaha hal m³ (**tijaabo — kooxdu ha go'aamiso qiimaha dhabta ah**) |
-| `BIYORAAD_BILL_DUE_DAYS` | 30 | Maalmaha biilku dhaco |
-| `DJANGO_DEBUG`, `DJANGO_SECRET_KEY`, `DJANGO_ALLOWED_HOSTS` | debug = true | Marka debug la damiyo (production) waa in la dejiyaa |
+BiyoRaad initially focuses on Hargeisa and its surrounding districts in the Maroodi Jeex region of Somaliland.
 
-Biilasha dhacay u beddel `overdue`: `python manage.py mark_overdue_bills` (maalin walba ku orod haddii loo baahdo).
+The system supports location management, allowing administrators to manage registered towns and locations.
 
-## Fiiro gaar ah
-- Xogta dhabta ah ee goobaha, ilaha iyo warbixinnada waa in maamuluhu geliyo; `seed_demo` waa tijaabo oo kaliya.
-- Khariidadda iyo magacyada goobaha waxaa sameeya OpenStreetMap; mashruucu ma xakameeyo.
-- Xogta kale iyo xaaladda mashruuca: `docs/project-management/06_integration-status.md`.
+The initial scope is designed to address local water information and management needs.
+
+👥 Our Team
+
+BiyoRaad is developed by a team of five members. Each member contributes specific skills and responsibilities to the successful development of the project.
+
+No.	Team Member	Role
+1	Huda Saed Osman	Frontend Developer
+2	Amina Sa’ad Daaud	UI/UX Designer
+3	Asma Mohmed Artan	Project Manager
+4	Safa Abdi Lahi Sheikh Hassan	Backend Developer
+5	Xamda Abdi Ali	Database Developer & Tester
+
+Team Collaboration
+
+* Frontend Developer: Develops the user interface and integrates frontend functionality.
+* UI/UX Designer: Designs the user experience, layouts, and visual components.
+* Project Manager: Coordinates tasks, manages project documentation, and monitors progress.
+* Backend Developer: Develops server-side functionality, authentication, permissions, and APIs.
+* Database Developer & Tester: Works on database design, billing data, testing, and database documentation.
+
+Together, our team works to build a practical technology solution for water management challenges in Somaliland.
+
+🚀 Future Improvements
+
+* Expand water source coverage to more regions of Somaliland.
+* Improve water availability monitoring.
+* Introduce more advanced map features.
+* Improve reporting and analytics.
+* Enhance mobile accessibility.
+* Introduce additional water management capabilities.
+
+💡 Project Vision
+
+Our vision is to build a reliable digital platform that helps communities access water information, report water-related challenges, and improve water resource management.
+
+We believe technology can play an important role in supporting communities and improving access to essential resources.
+
+BiyoRaad – Find Water. Share Information. Support Communities.
+
+⸻
+
+📌 Project Information
+
+Project Name: BiyoRaad – Smart Water Finder
+
+Project Type: Web-Based Water Management System
+
+Location: Hargeisa, Somaliland
+
+Development Team: 5 Members
+
+Repository: https://github.com/huda-saed/BiyoRaad-Smart-Water-Finder
+
+Developed for: Telesom Academy Developers Competition
+
+⸻
+
+Building digital solutions for real-world challenges in Somaliland.
