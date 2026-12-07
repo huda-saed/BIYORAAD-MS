@@ -241,11 +241,11 @@ The initial scope is designed to address local water information and management 
 BiyoRaad is developed by a team of five members. Each member contributes specific skills and responsibilities to the successful development of the project.
 
 No.	Team Member	Role
-1	Huda Saed Osman	Frontend Developer
-2	Amina Sa’ad Daaud	UI/UX Designer
-3	Asma Mohmed Artan	Project Manager
+1	Huda Saed Osman	 Frontend Developer
+2	Amina Sa’ad Daaud	 UI/UX Designer
+3	Asma Mohmed Artan	 Project Manager
 4	Safa Abdi Lahi Sheikh Hassan	Backend Developer
-5	Xamda Abdi Ali	Database Developer & Tester
+5	Xamda Abdi Ali	 Database Developer & Tester
 
 Team Collaboration
 
@@ -288,7 +288,7 @@ Development Team: 5 Members
 
 Repository: https://github.com/huda-saed/BiyoRaad-Smart-Water-Finder
 
-Developed for: Telesom Academy Developers Competition
+
 
 ⸻
 
